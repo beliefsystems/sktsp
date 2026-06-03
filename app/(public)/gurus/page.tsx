@@ -15,10 +15,19 @@ export default function GurusPage() {
                 </span>
                 <h1 className="heading-primary text-primary mb-4">Our Teachers</h1>
                 <div className="divider-gold" />
-                <p className="body-text text-lg mb-8 text-foreground/80 leading-relaxed md:px-6">
-                    We are compiling the profiles of our revered faculty members.
-                    Please check back soon to learn about our Gurus.
-                </p>
+                <div className="body-text text-lg mb-8 text-foreground/80 leading-relaxed md:px-6 text-left space-y-2">
+                    <p>Sri Adheeshwaran Ganapati-</p>
+                    <p>Sri R.Mohanakrishnan- Vocal ( SAngeetham)</p>
+                    <p>Smt Dr.Vidhya Sadasiva -</p>
+                    <p>Smt Prashanthi.M </p>
+                    <p>Sri M.S. Venkatasubramaniam (Mridangam)</p>
+                    <p>Sri Hariharan- (Mridangam)</p>
+                </div>
+
+<p>Sri D Venkatasubramaniam - (Ghatam)</p>
+<p>Sri Sivaram Suresh- (Violin)</p>
+<p>Smt Dr Suganthi (Sanskrit)</p>
+                </div>
                 <Link href="/" className="btn-secondary">
                     Return to Home
                 </Link>

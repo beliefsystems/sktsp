@@ -15,10 +15,12 @@ export default function ContactPage() {
                 </span>
                 <h1 className="heading-primary text-primary mb-4">Contact Us</h1>
                 <div className="divider-gold" />
-                <p className="body-text text-lg mb-8 text-foreground/80 leading-relaxed md:px-6">
-                    We are setting up our contact channels.
-                    In the meantime, please refer to the contact details found in the footer.
-                </p>
+                <div className="body-text text-lg mb-8 text-foreground/80 leading-relaxed md:px-6 text-left space-y-2">
+                    <p>M Prashanthi  - +91 9176534702</p>
+                    <p>R Mahadevan   - +91 9176555396</p>
+                    <p>R Vinoth      - +91 9176695119</p>
+                    <p>Email: sangeethapatasala@gmail.com</p>
+                </div>
                 <Link href="/" className="btn-secondary">
                     Return to Home
                 </Link>
