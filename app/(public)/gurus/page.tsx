@@ -22,12 +22,11 @@ export default function GurusPage() {
                     <p>Smt Prashanthi.M </p>
                     <p>Sri M.S. Venkatasubramaniam (Mridangam)</p>
                     <p>Sri Hariharan- (Mridangam)</p>
+                    <p>Sri D Venkatasubramaniam - (Ghatam)</p>
+                    <p>Sri Sivaram Suresh- (Violin)</p>
+                    <p>Smt Dr Suganthi (Sanskrit)</p>
                 </div>
-
-<p>Sri D Venkatasubramaniam - (Ghatam)</p>
-<p>Sri Sivaram Suresh- (Violin)</p>
-<p>Smt Dr Suganthi (Sanskrit)</p>
-                </div>
+            </div>
                 <Link href="/" className="btn-secondary">
                     Return to Home
                 </Link>
