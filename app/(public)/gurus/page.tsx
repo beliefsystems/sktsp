@@ -31,6 +31,5 @@ export default function GurusPage() {
                     Return to Home
                 </Link>
             </div>
-        </div>
     );
 }
