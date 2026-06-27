@@ -16,8 +16,7 @@ export default function CurriculumPage() {
                 <h1 className="heading-primary text-primary mb-4">Course Structure</h1>
                 <div className="divider-gold" />
                 <p className="body-text text-lg mb-8 text-foreground/80 leading-relaxed md:px-6">
-                    Details regarding our comprehensive curriculum and syllabus are currently being updated.
-                    Please check back soon.
+                    <image href=""></image>
                 </p>
                 <Link href="/" className="btn-secondary">
                     Return to Home
